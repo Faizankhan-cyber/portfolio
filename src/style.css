@@ -1814,6 +1814,12 @@ header.scrolled {
 }
 
 /* Featured Credential Cards (Microsoft AZ-900 & SC-900) */
+.featured-certs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
 .featured-cert-card {
   background: linear-gradient(140deg, rgba(10, 17, 13, 0.95) 0%, rgba(13, 24, 18, 0.92) 100%);
   border: 1px solid rgba(0, 245, 160, 0.45);
@@ -1822,11 +1828,8 @@ header.scrolled {
   overflow: hidden;
   transition: var(--transition);
   position: relative;
-  margin-bottom: 24px;
-}
-
-.featured-cert-card:last-child {
-  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .featured-cert-card:hover {
@@ -1877,10 +1880,11 @@ header.scrolled {
 }
 
 .featured-cert-body {
-  padding: 28px 24px;
+  padding: 24px;
   display: flex;
   flex-direction: column;
   gap: 18px;
+  flex: 1;
 }
 
 .featured-cert-header-row {
@@ -1955,7 +1959,7 @@ header.scrolled {
 
 .featured-cert-domains-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: 10px;
 }
 
@@ -1981,6 +1985,7 @@ header.scrolled {
   flex-wrap: wrap;
   gap: 12px;
   padding-top: 6px;
+  margin-top: auto;
 }
 
 .featured-cert-actions {
@@ -2609,6 +2614,10 @@ footer {
   }
   
   .learning-paths-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-certs-grid {
     grid-template-columns: 1fr;
   }
 }

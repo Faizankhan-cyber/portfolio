@@ -36,8 +36,9 @@ export const Certifications: React.FC = () => {
                 <span>Featured Vendor Certifications ({featuredCerts.length})</span>
               </div>
 
-              {featuredCerts.map((featuredCert) => (
-                <div key={featuredCert.id} className="featured-cert-card">
+              <div className="featured-certs-grid">
+                {featuredCerts.map((featuredCert) => (
+                  <div key={featuredCert.id} className="featured-cert-card">
                   {/* Topbar */}
                   <div className="featured-cert-topbar">
                     <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
@@ -149,6 +150,7 @@ export const Certifications: React.FC = () => {
                   </div>
                 </div>
               ))}
+              </div>
             </div>
           )}
 
