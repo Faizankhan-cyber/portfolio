@@ -77,6 +77,10 @@ export interface CredentialItem {
   verificationStatus: 'Completed & Earned' | 'Course Completed' | 'Simulation Completed' | 'Curriculum Study / Flagged for Review';
   isFeatured?: boolean;
   isFlaggedForReview?: boolean;
+  description?: string;
+  appliedProjectLabel?: string;
+  appliedProjectAriaLabel?: string;
+  footerNote?: string;
   topics?: string[];
   credentialUrl?: string;
   credentialId?: string;

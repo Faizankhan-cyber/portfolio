@@ -83,6 +83,7 @@ EXPERIENCE & COMMUNITY
 • Self-Directed Cloud & Security Lab Practice (Sept 2025 – Present)
 
 COMPLETED CREDENTIALS & LEARNING ACHIEVEMENTS
+• Microsoft: Microsoft Certified: Azure Fundamentals (AZ-900) [Earned Vendor Certification] — Verify: https://learn.microsoft.com/api/credentials/share/en-us/FaizanKhanKhaleel-1618/40E9FFCA8136FE18?sharingId=8E452CCC72BB601C
 • Microsoft: Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900) [Earned Vendor Certification] — Verify: https://learn.microsoft.com/en-us/users/faizankhankhaleel-1618/credentials/69f9fef53535b00b
 • DataCamp: Understanding Azure Fundamentals (AZ-900)
 • DataCamp: GitHub Foundations

@@ -70,7 +70,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onExploreProjects }) =
         { text: 'Available commands:', tone: 'accent' },
         { text: '  whoami      -> Profile, college & specialization', tone: 'bright' },
         { text: '  azure       -> Togetherly Azure Platform V1-V4 roadmap', tone: 'bright' },
-        { text: '  certs       -> Verified Microsoft certification & courses', tone: 'bright' },
+        { text: '  certs       -> Verified Microsoft certifications & courses', tone: 'bright' },
         { text: '  projects    -> List all 6 Azure & Hackathon projects', tone: 'bright' },
         { text: '  contact     -> Direct email, GitHub & LinkedIn links', tone: 'bright' },
         { text: '  resume      -> Open printable resume preview modal', tone: 'bright' },
@@ -94,17 +94,17 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onExploreProjects }) =
         { text: '  Lifecycle: Build -> Verify -> Document -> Decommission (26 screenshots)', tone: 'muted' }
       ];
     } else if (normalized === 'certs' || normalized === 'certifications') {
-      const featured = CREDENTIALS.find((c) => c.isFeatured);
+      const featured = CREDENTIALS.filter((c) => c.isFeatured);
       lines = [
+        ...featured.map((cert) => ({
+          text: `★ Featured: ${cert.title} (${cert.examCode}) — ${cert.issuer}`,
+          tone: 'accent' as const
+        })),
         {
-          text: `★ Featured: ${featured?.title} (${featured?.examCode}) — ${featured?.issuer}`,
-          tone: 'accent'
+          text: `  + ${CREDENTIALS.length - featured.length} verified course certificates, learning paths & simulations`,
+          tone: 'bright' as const
         },
-        {
-          text: `  + ${CREDENTIALS.length - 1} verified course certificates, learning paths & simulations`,
-          tone: 'bright'
-        },
-        { text: '  Tip: Scroll to #certifications for full audited breakdown.', tone: 'muted' }
+        { text: '  Tip: Scroll to #certifications for full audited breakdown.', tone: 'muted' as const }
       ];
     } else if (normalized === 'projects' || normalized === 'ls projects') {
       const azure = PROJECTS.filter((p) => p.category === 'azure');

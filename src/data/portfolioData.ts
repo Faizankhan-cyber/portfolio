@@ -35,7 +35,7 @@ export const PERSONAL_INFO = {
     title: 'Current Technical Focus',
     target: 'Togetherly Azure Platform (V3 Planning)',
     labInProgress: 'Azure Bicep IaC Rebuild & OIDC Automation',
-    studyTrack: 'AZ-104 Cloud Administration (SC-900 Certified)',
+    studyTrack: 'AZ-104 Cloud Administration (AZ-900 & SC-900 Certified)',
     operatingSystem: 'Ubuntu Linux 24.04 LTS (Primary Lab OS)'
   }
 };
@@ -43,7 +43,7 @@ export const PERSONAL_INFO = {
 export const QUICK_METRICS: StatItem[] = [
   { id: 'projects', icon: 'fa-solid fa-cloud-arrow-up', value: '6', label: 'Technical Projects', code: 'LABS_BUILT: 06' },
   { id: 'cloud', icon: 'fa-solid fa-server', value: 'Azure', label: 'Primary Cloud Focus', code: 'ENV_PRIMARY: AZURE' },
-  { id: 'credentials', icon: 'fa-solid fa-certificate', value: '9', label: 'Certifications & Courses', code: 'CERTS_LOG: 09' },
+  { id: 'credentials', icon: 'fa-solid fa-certificate', value: '10', label: 'Certifications & Courses', code: 'CERTS_LOG: 10' },
   { id: 'community', icon: 'fa-solid fa-code-pull-request', value: 'GSSoC 26', label: 'Open Source Contributor', code: 'COMMUNITY: ACTIVE' }
 ];
 
@@ -405,6 +405,29 @@ export const PROJECTS: ProjectItem[] = [
 
 export const CREDENTIALS: CredentialItem[] = [
   {
+    id: 'msft-az900',
+    title: 'Microsoft Certified: Azure Fundamentals',
+    examCode: 'AZ-900',
+    issuer: 'Microsoft',
+    type: 'Certification',
+    verificationStatus: 'Completed & Earned',
+    isFeatured: true,
+    isFlaggedForReview: false,
+    description:
+      'Verified Microsoft certification demonstrating foundational mastery of cloud concepts, core Azure architectural components, compute, networking, storage services, and Azure cost management and governance.',
+    appliedProjectLabel: 'Applied in Azure Lab: Togetherly V1 & Secure Linux Web Server →',
+    appliedProjectAriaLabel: 'View how AZ-900 concepts were practically applied in Azure infrastructure labs',
+    footerNote: 'Credential Verified • Microsoft Azure Cloud Fundamentals',
+    credentialUrl:
+      'https://learn.microsoft.com/api/credentials/share/en-us/FaizanKhanKhaleel-1618/40E9FFCA8136FE18?sharingId=8E452CCC72BB601C',
+    topics: [
+      'Cloud concepts & shared responsibility model',
+      'Azure architecture, compute, networking & storage',
+      'Identity, access, security & governance basics',
+      'Azure pricing, cost management & SLA lifecycle'
+    ]
+  },
+  {
     id: 'msft-sc900',
     title: 'Microsoft Certified: Security, Compliance, and Identity Fundamentals',
     examCode: 'SC-900',
@@ -413,6 +436,11 @@ export const CREDENTIALS: CredentialItem[] = [
     verificationStatus: 'Completed & Earned',
     isFeatured: true,
     isFlaggedForReview: false,
+    description:
+      'Verified Microsoft certification demonstrating foundational mastery of cloud security, compliance principles, identity and access management with Microsoft Entra ID, and zero-trust security postures across Microsoft Azure.',
+    appliedProjectLabel: 'Applied in Azure Lab: Microsoft Entra ID & RBAC Project →',
+    appliedProjectAriaLabel: 'View how SC-900 concepts were practically applied in Azure RBAC project',
+    footerNote: 'Credential Verified • Microsoft Security & Identity',
     credentialUrl: 'https://learn.microsoft.com/en-us/users/faizankhankhaleel-1618/credentials/69f9fef53535b00b',
     topics: [
       'Microsoft Entra ID & RBAC governance',

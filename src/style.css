@@ -1813,7 +1813,7 @@ header.scrolled {
   flex-shrink: 0;
 }
 
-/* Featured Credential Card (Microsoft SC-900) */
+/* Featured Credential Cards (Microsoft AZ-900 & SC-900) */
 .featured-cert-card {
   background: linear-gradient(140deg, rgba(10, 17, 13, 0.95) 0%, rgba(13, 24, 18, 0.92) 100%);
   border: 1px solid rgba(0, 245, 160, 0.45);
@@ -1822,7 +1822,11 @@ header.scrolled {
   overflow: hidden;
   transition: var(--transition);
   position: relative;
-  margin-bottom: 32px;
+  margin-bottom: 24px;
+}
+
+.featured-cert-card:last-child {
+  margin-bottom: 0;
 }
 
 .featured-cert-card:hover {
